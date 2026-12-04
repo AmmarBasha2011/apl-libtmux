@@ -1,0 +1,20 @@
+{
+  "name": "libtmux",
+  "package": "libtmux",
+  "version": "1.0.0",
+  "title": "مكتبة libtmux — مكتبة libtmux للغة APL للغة APL",
+  "description": "مكتبة libtmux للغة APL. كلمات عربية للغة APL تلف حزمة libtmux.",
+  "entry": "libtmux_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libtmux"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libtmux"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libtmux"
+}
