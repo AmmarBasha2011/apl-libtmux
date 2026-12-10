@@ -3,7 +3,7 @@
  "package": "libtmux",
  "version": "1.0.0",
  "title": "مكتبة libtmux للغة APL",
- "description": "مكتبة libtmux للغة APL. كلمات عربية للغة APL تلف حزمة libtmux.",
+ "description": "التحكم في tmux ككائنات بأسماء عربية: الألواح وضمّها ومسحها.",
  "entry": "libtmux_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
